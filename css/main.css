@@ -1,0 +1,667 @@
+/* lobster-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Lobster';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/lobster-v32-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/rubik-v31-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-300italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 300;
+  src: url('../fonts/rubik-v31-latin-300italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/rubik-v31-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/rubik-v31-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/rubik-v31-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-500italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 500;
+  src: url('../fonts/rubik-v31-latin-500italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/rubik-v31-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-600italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 600;
+  src: url('../fonts/rubik-v31-latin-600italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/rubik-v31-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-700italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 700;
+  src: url('../fonts/rubik-v31-latin-700italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/rubik-v31-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-800italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 800;
+  src: url('../fonts/rubik-v31-latin-800italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/rubik-v31-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* rubik-900italic - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Rubik';
+  font-style: italic;
+  font-weight: 900;
+  src: url('../fonts/rubik-v31-latin-900italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  outline: none;
+}
+
+button {
+  border: none;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+main {
+  flex-grow: 1;
+}
+header{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-image: url('../imgs/kapuchino.png');
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+.meniu{
+  display: flex;
+  align-items: center;
+}
+.bar{
+  display: none;
+}
+.continer{
+  width: 100%;
+  max-width: 1512px;
+  margin: 0 auto;
+  padding: 20px;
+  overflow: hidden;
+}
+.saitnav-continer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sait-links{
+  display: flex;
+  gap: 35px;
+  font-family: 'Rubik';
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  a{
+  color: white;
+
+  }
+}
+.sait-links a:hover{
+  color: orange;
+}
+.hero-section{
+
+  display: flex; 
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+
+}
+.hero-article{
+  text-align: center;
+  
+  font-family: 'Lobster';
+  font-weight: 400;
+  font-size:100px ;
+  line-height:100% ;
+color: white;
+}
+.down-arow{
+  text-align: center;
+  img{
+    width: 70px;
+    height: 70px;
+  }
+}
+.shop{
+  display: flex;
+  gap: 26px;
+}
+@media(max-width:1192px){
+  .hero-article{
+    font-size:80px;
+  }
+}
+@media(max-width:960px){
+  .shop{
+    gap: 20px;
+  }
+}
+@media(max-width:845px){
+  .sait-links{
+    display: none;
+  }
+  .bar{
+    display: flex;
+  }
+  .hero-article{
+    font-size: 60px;
+  }
+  .shop{
+    gap: 15px;
+  }
+}
+@media(max-width:500px){
+.shop{
+  gap: 5px;
+
+}
+header{
+  background-image: url('../imgs/jeremy-yap-jn-HaGWe4yw-unsplash\ 2.png');
+}
+.hero-article{
+  font-size: 50px;
+}
+
+}
+main{}
+.asistent{
+  display: none;
+}
+.About{
+background-color: #FFF4D8;
+}
+.About-continer{
+  display: flex;
+  align-items: center;
+  padding: 82px 111px 82px auto;
+  gap: 135px;
+}
+.picture-point img{
+  width: 643px;
+}
+.about-article{
+  font-family: 'Lobster';
+  font-weight:400 ;
+  font-size: 50px;
+  line-height:50px ;
+  margin-bottom: 33px;
+}
+.about-text{
+  font-family: 'Rubik';
+  font-weight:400 ;
+  font-size:20px ;
+  line-height:30px ;
+  margin-bottom: 33px;
+}
+.about-btn{
+  font-family: 'Rubik';
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  background-color: #F39C11;
+  border-radius: 16px;
+  padding: 20px 30px;
+  color: white;
+}
+@media(max-width:1194px){
+  .picture-point img{
+    width: 487px;
+  }
+  .about-text{
+    font-size: 15px;
+  }
+  .about-btn{
+    padding: 20px 20px;
+  }
+}
+@media(max-width:1030px){
+  .about-article{
+    font-size: 40px;
+  }
+  .About-continer{
+    gap: 90px;
+  }
+  .about-btn{
+    font-size: 15px;
+  }
+  .picture-point img{
+    font-size: 400px;
+  }
+}
+@media(max-width:930px){
+  .picture-point img{
+    width: 400px;
+  }
+  .about-btn{
+    padding: 10px 10px;
+  }
+  .about-article{
+    font-size: 25px;
+  }
+}
+@media(max-width:860px){
+  .picture-point img{
+    display: none;
+  }
+  .asistent{
+    display: block;
+    width: 400px;
+  }
+  .content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media(max-width:450px){
+  .asistent{
+    width: 350px;
+  }
+}
+.features{
+  flex-grow: 1;
+  background-color: #3D210C;
+}
+.fetures-article {
+  margin-bottom: 30px;
+  font-family: 'rubik';
+  font-weight:600 ;
+  font-size: 30px;
+  line-height:38px ;
+  color: white;
+}
+.feature-text {
+  font-family: 'rubik';
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  margin-bottom: 30px;
+  color: white;
+}
+.box {
+  width: 286px;
+}
+.features-continer{
+height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.boxs{
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+.features-continer h1{
+  font-family: 'Lobster';
+  font-weight: 400;
+  font-size:50px ;
+  line-height:50px ;
+  margin-bottom: 33px;
+  text-align: center;
+  color: white;
+}
+.features-continer img{
+  margin-bottom: 30px;
+}
+@media(max-width:1194px){
+  .features-continer img{
+    width: 100px;
+  }
+}
+@media(max-width:1020px){
+  .fetures-article{
+    font-size: 20px;
+  }
+  .feature-text{
+    font-size: 15px;
+  }
+
+}
+@media(max-width:940px){
+  .boxs{
+    display: block;
+  }
+  .box{
+    width: 100%;
+  }
+}
+.Our-meniu {
+  background-color: #FFF4D8;
+}
+
+.ourmeniu-continer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+
+
+}
+.main-meniu-article {
+  font-family: 'lobster';
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 50px;
+  align-self: center;
+  color: black;
+}
+
+
+.chests{
+ display: flex; 
+ gap: 70px;
+ 
+  
+}
+.chest {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  width: 444px;
+  background-color: white;
+border-radius: 10px;
+
+}
+.meniu-artikle {
+  margin-bottom: 33px;
+font-family: 'Rubik';
+font-weight: 600;
+font-size: 30px;
+line-height: 40px;
+}
+.meniu-text {
+  font-family: 'Rubik';
+  margin-bottom: 33px;
+  font-weight: 400;
+  font-weight: 20px;
+  line-height: 25px;
+}
+
+.payment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.price {
+  font-family: 'rubik';
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 40px;
+}
+.card {
+  display: flex;
+  align-items: center;
+  padding: 20px 60px;
+  border-radius: 16px;
+  background-color: transparent;
+  border: 1px solid orange;
+  color: orange;
+}
+@media(max-width:1510px){
+  .chest{
+    max-width: 400px;
+  }
+  .meni-imgs{
+    width: 320px;
+  }
+}
+@media(max-width:1380px){
+.chests{
+  gap: 50px;
+}
+}
+@media(max-width:1350px){
+.chests{
+  gap: 30px;
+}
+.chest{
+  max-width: 350px;
+}
+.meni-imgs{
+  max-width: 300px;
+}
+.card{
+  padding: 15px 40px;
+}
+.price{
+  font-size: 30px;
+}
+}
+@media(max-width:1145px){
+  .chests{
+    flex-wrap: wrap;
+  }
+  .chest{
+    max-width: 250px ;
+  }
+  .meni-imgs{
+   max-width: 200px;
+  }
+  .price{
+    font-size: 20px;
+  }
+    .card{
+      padding: 15px 30px;
+    }
+    .meniu-artikle{
+      margin-bottom: 15px;
+    }
+        .meniu-text{
+      margin-bottom: 15px;
+    }
+}
+footer{
+  background-color: #3D210C;
+
+}
+.social-saits{
+
+  width: 400px;
+}
+  footer p{
+  color: white;
+}
+footer h1 { color: white;}
+
+.ads {
+}
+.frist-section{
+  display: flex;
+  align-items: center;
+  
+  gap: 72px;
+}
+.ads-continer {
+  width: 100%;
+  max-width: 1512px;
+   display: flex;
+   flex-direction: column;
+   gap: 00px;
+   align-items: center;
+  padding: 62px 50px 172px 50px;
+  gap: 72px;
+}
+.social-saits {
+  max-width: 457px;
+}
+.social-text {
+  margin-bottom: 20px;
+  margin-top:20px ;
+}
+.saits {
+}
+.Contact {
+  max-width: 354px;
+}
+.locats {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+.locats-text {
+}
+form{
+  width: 457px;
+}
+.form-article {
+}
+.subscribe-btn button {
+  background-color: #F39C11;
+  padding: 10px 20px ;
+  border-radius: 8px;
+  margin-bottom: 20px;
+
+}
+input{
+  max-width: 457px;
+  width: 100%;
+  border-radius: 16px;
+  padding: 20px 0px 20px 10px;
+  margin-bottom: 10px;
+}
+.final-text{
+  text-align: center;
+  width: 100%;
+  
+}
+.final img{
+  margin-top:100px ;
+  width: 100%;
+  max-width: 1405px;
+  min-width: 0px;
+  
+}
+@media(max-width:1232px) {
+  .frist-section{
+    gap: 30px;
+  }
+
+}
+@media(max-width:1142px){
+  .frist-section{
+ flex-wrap: wrap;
+ gap: 72px;
+  }
+
+}
+@media(max-width:560px){
+  input{
+    width: 300px;
+  }
+  .frist-section{
+      padding: 50px 50px 100px px;
+  
+  }
+  .social-saits{
+    width: 200px;
+  }
+  .content{
+    width: 241px;
+  }
+  form{
+    width: 200px;
+  }
+
+}
