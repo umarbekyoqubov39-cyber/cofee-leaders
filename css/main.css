@@ -222,6 +222,11 @@ color: white;
     height: 70px;
   }
 }
+.down-arow img:hover{
+  width: 90px;
+  height: 90px;
+  cursor: pointer;
+}
 .shop{
   display: flex;
   gap: 26px;
@@ -302,6 +307,12 @@ background-color: #FFF4D8;
   border-radius: 16px;
   padding: 20px 30px;
   color: white;
+}
+.about-btn:hover{
+  padding: 30px 40px;
+  background-color: blue;
+  color: #F39C11;
+  cursor: pointer;
 }
 @media(max-width:1194px){
   .picture-point img{
@@ -498,6 +509,11 @@ line-height: 40px;
   border: 1px solid orange;
   color: orange;
 }
+.card:hover{
+  padding: 30px 70px;
+  background-color: aqua;
+  cursor: pointer;
+}
 @media(max-width:1510px){
   .chest{
     max-width: 400px;
@@ -620,6 +636,10 @@ input{
   border-radius: 16px;
   padding: 20px 0px 20px 10px;
   margin-bottom: 10px;
+}
+input:hover{
+  padding: 30px 0px 30px 10px;
+  box-shadow: 2px 7px 43px 0px rgba(0,0,0,0.75);
 }
 .final-text{
   text-align: center;
